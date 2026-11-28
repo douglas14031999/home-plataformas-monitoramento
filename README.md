@@ -8,6 +8,8 @@ Portal centralizador de acesso às plataformas de monitoramento pedagógico e ed
 
 - **Educação Infantil:** [ei.provacanoa.tech](https://ei.provacanoa.tech/)
 - **Ensino Fundamental I (Anos Iniciais):** [anosiniciais.provacanoa.tech](https://anosiniciais.provacanoa.tech/)
+- **Relatório das Escolas - 2026:** [relatorio.provacanoa.tech](https://relatorio.provacanoa.tech/)
+- **Relatório SEMED - 2026:** [relatoriosemed.provacanoa.tech](https://relatoriosemed.provacanoa.tech/)
 - *Outras etapas e frentes de monitoramento serão adicionadas conforme disponibilidade.*
 
 ---
